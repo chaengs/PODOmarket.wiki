@@ -5,6 +5,7 @@
     - 로그인을 하지 않은 경우 : 로그인 화면
     - 로그인이 되어 있는 경우 : 포도마켓 피드  
  
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804686-c2fd1757-218c-4d40-a3b4-f21f0f85e5dc.gif"></p>
   
 ## 🍇로그인
 - 로그인 메인 화면에서 `이메일로 로그인` 을 클릭하면 이메일로 로그인할 수 있는 화면으로 이동합니다.
@@ -13,6 +14,7 @@
 - 입력창에 focus 될 경우에는 선의 색이 변합니다.(회색 -> 보라색)
 - SNS(카카오톡, 구글, 페이스북) 로그인은 구현되어 있지 않습니다.
   
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804587-f2b19184-ab04-4433-a22e-7631a380993d.gif"></p>
   
 ## 🍇회원가입
 - 로그인 메인 화면에서 `회원가입` 을 누르거나 이메일 로그인 화면에서 `이메일로 회원가입` 을 누르면 회원가입 화면이 나타납니다.
@@ -25,7 +27,7 @@
     - 사용자 이름과 소개는 다른 사용자와 중복될 수 있지만 계정 ID는 중복이 불가합니다.
     - 프로필 설정에서도 유효성 검사가 진행됩니다. 계정 ID에 대한 중복 유무와 형식을 검사합니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804740-4f8b9610-f198-40b7-92f2-cadbc641ab79.gif"></p>
   
 # 홈
 ## 🍇홈 화면(피드)
@@ -33,14 +35,14 @@
 - 피드에는 자신이 팔로우한 사용자의 게시글만 확인할 수 있습니다.
 - 팔로우한 사용자가 없을 경우와 내가 팔로우한 사용자가 올린 게시글이 없는 경우 "유저를 검색해 팔로우 해보세요!" 문구와 함께 `검색하기` 버튼이 표시됩니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img width="300px" src="https://user-images.githubusercontent.com/73277502/154805261-41771b43-7229-464f-8f5b-c4a6f051c4e6.png"></p>
   
 ## 🍇검색
 - 사용자 이름과 계정ID를 검색할 수 있습니다.
 - 검색 결과는 실시간으로 페이지에 나타납니다.
 - 검색 결과를 누르면 해당 계정의 프로필 페이지로 이동합니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154805207-fea0179b-f31f-49ea-a32b-bc288318d3b8.gif"></p>
   
 # 프로필 페이지
 ## 🍇다른 사용자의 프로필 페이지
@@ -50,26 +52,24 @@
 - 판매 중인 상품 섹션은 등록한 상품이 없을 경우에는 표시되지 않습니다.
 - 게시글 섹션에서는 목록형과 앨범형으로 게시글들을 확인할 수 있습니다. 기본형은 목록형이며, 이미지가 없는 게시글을 경우에는 앨범형에서는 표시되지 않습니다.
 - 또한 사용자가 올린 게시글이 없을 경우에는 게시글이 나타나지 않습니다.
-  
-<p align="center"><img src=""></p>
-  
 ## 🍇나의 프로필 페이지
 - 다른 사용자의 프로필 페이지와 거의 같습니다.
 - 다른 점은 팔로우 버튼 대신 프로필 수정 버튼과 상품 등록 버튼이 표시됩니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img width="300px" src="https://user-images.githubusercontent.com/73277502/154805031-c11104a5-eb6c-42de-85f9-80752b12a131.png"></p>
+  
+- 게시글 피드는 `목록형`과 `앨범형`으로 변경하여 볼 수 있습니다.
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154805091-d35b7912-a25b-42b9-a49f-c0ccd53cb51d.gif"></p>
   
 ## 🍇프로필 수정
 - 나의 프로필 페이지에서 `프로필 수정` 버튼을 클릭하면 프로필을 수정할 수 있는 페이지가 나타납니다.
 - 입력창에 대한 명세는 회원가입에서의 프로필 설정과 동일합니다. 유효성 검사가 통과되지 않을 경우 `저장` 버튼이 활성화되지 않습니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804818-eff2fbcf-edb6-473f-9d69-9107c56e36ca.gif"></p>
   
 ## 🍇로그아웃
 - 우측 상단 메뉴 버튼을 누르면 모달이 표시됩니다.
 - 로그아웃시 로그인 화면으로 페이지 전환됩니다.
-  
-<p align="center"><img src=""></p>
   
 # 게시글
 ## 🍇상품 등록
@@ -77,7 +77,7 @@
 - 상품 이미지, 상품명, 가격, 상품 설명을 기입해야 하며 모든 입력이 완료되면 `저장` 버튼이 활성화됩니다.
 - 상품명은 2~15자 이내로 입력이 가능하며, 가격은 숫자를 입력하면 자동으로 원단위로 변환됩니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804870-7eab520f-d817-492e-b491-08cbf1eefc01.gif"></p>
   
 ## 🍇게시글 작성
 - 게시글을 작성할 수 있는 페이지로, 하단 메뉴바에서 `게시글 작성`을 클릭하면 표시됩니다.
@@ -85,28 +85,25 @@
 - 사진은 우측 하단 버튼을 클릭하면 업로드할 수 있으며, 최대 3장까지 가능합니다.
 - 글이나 사진 중 하나만 작성해도 업로드가 가능합니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804913-271819c0-7f9e-49ae-be67-e6101445a25a.gif"></p>
   
 ## 🍇좋아요
 - 게시글이 나타나는 모든 페이지에 해당합니다.
 - 게시글 하단에는 하트 모양의 좋아요 버튼이 있습니다.
 - 빈 하트를 클릭하면 색이 칠해진 하트로 변하고, 색이 칠해진 하트를 누르면 빈 하트로 변합니다.
 - 좋아요 개수는 카운트 되어 하트모양 우측에 표시됩니다.
-  
-<p align="center"><img src=""></p>
-  
 ## 🍇댓글
 - 댓글 삭제 및 신고하기 기능을 구현합니다.
 - 댓글 작성이 현재 시간으로 부터 몇 초, 분, 시간 전에 작성되었는지 표시합니다.
 - 댓글 개수는 카운트 되어 말풍선 아이콘 우측에 표시됩니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804894-81bcf81e-1d24-446a-aace-5b081a35ebf9.gif"></p>
   
 ## 🍇게시글 삭제
 - 게시글 우측 상단 메뉴 버튼을 누르면 모달이 나타납니다.
 - 삭제 버튼을 눌러 게시글을 삭제할 수 있습니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154805185-f56b54ac-209b-402f-b20d-9bc986aebd45.gif"></p>
   
 ## 🍇채팅방
 - 채팅 입력창에서 텍스트가 입력되면 전송 버튼이 활성화됩니다.
@@ -114,4 +111,4 @@
 - `전송`버튼을 누르면 작성한 메세지가 채팅창에 올라갑니다.
 - 마크업만 구현되어있습니다.
   
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73277502/154804793-3bade49a-8986-4851-a744-d3078deaf007.gif"></p>
